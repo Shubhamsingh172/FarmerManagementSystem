@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Farmer Dashboard</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f5f7fa;
+        }
+
+        .navbar {
+            background: linear-gradient(135deg, #2c3e50, #27ae60);
+        }
+
+        .card {
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .action-card {
+            transition: 0.3s;
+        }
+
+        .action-card:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- 🔥 NAVBAR -->
+<nav class="navbar navbar-dark px-4">
+    <span class="navbar-brand">🚜 Farmer Dashboard</span>
+    <a href="/logout" class="btn btn-danger">Logout</a>
+</nav>
+
+<div class="container mt-4">
+
+    <!-- 👤 USER INFO -->
+    <div class="card p-4 mb-4">
+        <h4>Welcome, {{ user[1] }} 👋</h4>
+        <p class="mb-1"><strong>Email:</strong> {{ user[2] }}</p>
+        <p><strong>Role:</strong> {{ user[4] }}</p>
+    </div>
+
+    <!-- 🚀 ACTION CARDS -->
+    <div class="row g-4">
+
+        <div class="col-md-3">
+            <div class="card p-3 text-center action-card">
+                <h5>🌾 Add Crop</h5>
+                <p>Manage your crops</p>
+                <a href="/add_crop" class="btn btn-primary">Open</a>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-3 text-center action-card">
+                <h5>💸 Expenses</h5>
+                <p>Track your spending</p>
+                <a href="/add_expense" class="btn btn-warning">Open</a>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-3 text-center action-card">
+                <h5>💰 Finance</h5>
+                <p>Manage your income</p>
+                <a href="/finance" class="btn btn-success">Open</a>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-3 text-center action-card">
+                <h5>📊 Reports</h5>
+                <p>View analytics</p>
+                <a href="/reports" class="btn btn-info">Open</a>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
